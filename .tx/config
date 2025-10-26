@@ -1,0 +1,10 @@
+[main]
+host = https://app.transifex.com
+
+[o:needy-girl-overload-polish-translation-team:p:children-of-silentown-pl:r:en]
+source_file = source/en.json
+file_filter = translated/<lang>/pl.json
+minimum_perc = 0
+source_lang = en
+resource_name = TEXT
+type = STRUCTURED_JSON
